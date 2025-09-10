@@ -1,0 +1,14 @@
+C:\Users\LOGANMCCARTY\source\repos\Queues_mccarty_logan\Queues_mccarty_logan\bin\Debug\net8.0\Queues_mccarty_logan.exe
+C:\Users\LOGANMCCARTY\source\repos\Queues_mccarty_logan\Queues_mccarty_logan\bin\Debug\net8.0\Queues_mccarty_logan.deps.json
+C:\Users\LOGANMCCARTY\source\repos\Queues_mccarty_logan\Queues_mccarty_logan\bin\Debug\net8.0\Queues_mccarty_logan.runtimeconfig.json
+C:\Users\LOGANMCCARTY\source\repos\Queues_mccarty_logan\Queues_mccarty_logan\bin\Debug\net8.0\Queues_mccarty_logan.dll
+C:\Users\LOGANMCCARTY\source\repos\Queues_mccarty_logan\Queues_mccarty_logan\bin\Debug\net8.0\Queues_mccarty_logan.pdb
+C:\Users\LOGANMCCARTY\source\repos\Queues_mccarty_logan\Queues_mccarty_logan\obj\Debug\net8.0\Queues_mccarty_logan.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LOGANMCCARTY\source\repos\Queues_mccarty_logan\Queues_mccarty_logan\obj\Debug\net8.0\Queues_mccarty_logan.AssemblyInfoInputs.cache
+C:\Users\LOGANMCCARTY\source\repos\Queues_mccarty_logan\Queues_mccarty_logan\obj\Debug\net8.0\Queues_mccarty_logan.AssemblyInfo.cs
+C:\Users\LOGANMCCARTY\source\repos\Queues_mccarty_logan\Queues_mccarty_logan\obj\Debug\net8.0\Queues_mccarty_logan.csproj.CoreCompileInputs.cache
+C:\Users\LOGANMCCARTY\source\repos\Queues_mccarty_logan\Queues_mccarty_logan\obj\Debug\net8.0\Queues_mccarty_logan.dll
+C:\Users\LOGANMCCARTY\source\repos\Queues_mccarty_logan\Queues_mccarty_logan\obj\Debug\net8.0\refint\Queues_mccarty_logan.dll
+C:\Users\LOGANMCCARTY\source\repos\Queues_mccarty_logan\Queues_mccarty_logan\obj\Debug\net8.0\Queues_mccarty_logan.pdb
+C:\Users\LOGANMCCARTY\source\repos\Queues_mccarty_logan\Queues_mccarty_logan\obj\Debug\net8.0\Queues_mccarty_logan.genruntimeconfig.cache
+C:\Users\LOGANMCCARTY\source\repos\Queues_mccarty_logan\Queues_mccarty_logan\obj\Debug\net8.0\ref\Queues_mccarty_logan.dll

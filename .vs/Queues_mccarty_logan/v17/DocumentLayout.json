@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LOGANMCCARTY\\source\\repos\\Queues_mccarty_logan\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A7F8D1FB-9220-41A7-9D53-69CEC9AD33CB}|Queues_mccarty_logan\\Queues_mccarty_logan.csproj|c:\\users\\loganmccarty\\source\\repos\\queues_mccarty_logan\\queues_mccarty_logan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7F8D1FB-9220-41A7-9D53-69CEC9AD33CB}|Queues_mccarty_logan\\Queues_mccarty_logan.csproj|solutionrelative:queues_mccarty_logan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7F8D1FB-9220-41A7-9D53-69CEC9AD33CB}|Queues_mccarty_logan\\Queues_mccarty_logan.csproj|c:\\users\\loganmccarty\\source\\repos\\queues_mccarty_logan\\queues_mccarty_logan\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7F8D1FB-9220-41A7-9D53-69CEC9AD33CB}|Queues_mccarty_logan\\Queues_mccarty_logan.csproj|solutionrelative:queues_mccarty_logan\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7F8D1FB-9220-41A7-9D53-69CEC9AD33CB}|Queues_mccarty_logan\\Queues_mccarty_logan.csproj|c:\\users\\loganmccarty\\source\\repos\\queues_mccarty_logan\\queues_mccarty_logan\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7F8D1FB-9220-41A7-9D53-69CEC9AD33CB}|Queues_mccarty_logan\\Queues_mccarty_logan.csproj|solutionrelative:queues_mccarty_logan\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\LOGANMCCARTY\\source\\repos\\Queues_mccarty_logan\\Queues_mccarty_logan\\Player.cs",
+              "RelativeDocumentMoniker": "Queues_mccarty_logan\\Player.cs",
+              "ToolTip": "C:\\Users\\LOGANMCCARTY\\source\\repos\\Queues_mccarty_logan\\Queues_mccarty_logan\\Player.cs",
+              "RelativeToolTip": "Queues_mccarty_logan\\Player.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACMAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T18:10:35.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Game.cs",
+              "DocumentMoniker": "C:\\Users\\LOGANMCCARTY\\source\\repos\\Queues_mccarty_logan\\Queues_mccarty_logan\\Game.cs",
+              "RelativeDocumentMoniker": "Queues_mccarty_logan\\Game.cs",
+              "ToolTip": "C:\\Users\\LOGANMCCARTY\\source\\repos\\Queues_mccarty_logan\\Queues_mccarty_logan\\Game.cs",
+              "RelativeToolTip": "Queues_mccarty_logan\\Game.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAABAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T18:01:29.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LOGANMCCARTY\\source\\repos\\Queues_mccarty_logan\\Queues_mccarty_logan\\Program.cs",
+              "RelativeDocumentMoniker": "Queues_mccarty_logan\\Program.cs",
+              "ToolTip": "C:\\Users\\LOGANMCCARTY\\source\\repos\\Queues_mccarty_logan\\Queues_mccarty_logan\\Program.cs",
+              "RelativeToolTip": "Queues_mccarty_logan\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABwAAABsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T17:50:38.29Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
